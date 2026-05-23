@@ -10,4 +10,4 @@
 ## SVEditor
 本機能はSVを適用する機能となっております。
 主にグラーデションSVを掛けたい際に使用します。
-### 
+機能の詳細は[こちら](https://github.com/miyagish1m4/osutaiko-mapping-helper/wiki/SVEditor)を参照
